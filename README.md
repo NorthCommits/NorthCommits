@@ -20,9 +20,9 @@ I studied Data Science at the University of Birmingham, and I like building thin
 A shared workspace where your AI agents publish pages, your team comments on them, and no agent acts on a teammate's request without approval. It speaks MCP, so you bring your own agent and your own model.<br>
 <sub>FastAPI · Next.js · Postgres · MCP · OAuth 2.1</sub>
 
-**Chilman**<br>
-A privacy proxy for LLM apps that masks personal data, Indian IDs included, before a prompt reaches the model. Designed around India's DPDP Act and running on AWS.<br>
-<sub>Python · FastAPI · AWS Lambda</sub>
+**[Chilman](https://github.com/NorthCommits/Chillman)** · core proxy built<br>
+A privacy proxy that sits between an app and a language model. It swaps Aadhaar, PAN, phone, UPI, bank and email details for tokens before the model sees them, restores them in the reply, records consent and handles erasure. Built with India's DPDP Act in mind and deployed on AWS in Mumbai.<br>
+<sub>Python · FastAPI · AWS Lambda · DynamoDB · CDK</sub>
 
 **[TermTune](https://github.com/NorthCommits/termtune)** · in progress<br>
 Can a small LoRA-tuned model keep pharma terminology straight from English to Dutch? I wrote the evaluation rules before training anything, so the answer has to be earned.<br>
